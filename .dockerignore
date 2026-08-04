@@ -1,0 +1,13 @@
+target/
+.git/
+.idea/
+*.iml
+*.log
+.env
+.env.*
+specs/
+.specify/
+CLAUDE.md
+docker-compose.yml
+.gitignore
+.dockerignore

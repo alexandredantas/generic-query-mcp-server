@@ -1,0 +1,11 @@
+micronaut:
+  application:
+    name: generic-query-mcp-server
+  server:
+    port: 8080
+    read-timeout: 300
+
+vault:
+  uri: ${VAULT_ADDR:`http://localhost:8200`}
+  token: ${VAULT_TOKEN}
+  secret-path: ${VAULT_SECRET_PATH:secret}
