@@ -1,0 +1,3 @@
+vault:
+  token: test-vault-token
+  secret-path: secret
